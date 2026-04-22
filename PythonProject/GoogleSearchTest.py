@@ -7,7 +7,7 @@ from selenium.webdriver.common.by import By
 class GoogleSearch(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.driver = webdriver.Chrome()
+        cls.driver = webdriver.Edge()
         cls.driver.implicitly_wait(10)
         cls.driver.maximize_window()
 

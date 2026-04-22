@@ -1,4 +1,6 @@
 import time
+
+import HtmlTestRunner
 from selenium import webdriver
 import unittest
 
@@ -10,7 +12,7 @@ class LoginPOMTest(unittest.TestCase):
 
     @classmethod
     def setUp(cls):
-        cls.driver = webdriver.Chrome()
+        cls.driver = webdriver.Edge()
         cls.driver.implicitly_wait(10)
         cls.driver.maximize_window()
 
@@ -38,7 +40,7 @@ class LoginPOMTest(unittest.TestCase):
 
 
 if __name__ == "__main__":
-   unittest.main()
+    unittest.main(testRunner=HtmlTestRunner.HTMLTestRunner(output="Reports"))
 
 
 
